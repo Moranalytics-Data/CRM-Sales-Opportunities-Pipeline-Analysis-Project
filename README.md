@@ -25,6 +25,9 @@ It is described as “B2B sales pipeline data from a fictitious company that sel
 - New fields created – such as combined “Region/Manager” category – for more precise analyses.
 
 ## Findings
+
+### Sales Agents
+
 **Top- and bottom-performing offices, sales agents, and products** were determined (see screenshots below for an example of sales agent data). It was noted that  also five sales agents on the **Sales_Team** list do not appear in the **Sales_Pipeline** records.
 
 <p align="center">
@@ -32,6 +35,8 @@ It is described as “B2B sales pipeline data from a fictitious company that sel
 </p>
 
 ---
+
+### Pipeline
 
 Regarding overall pipeline performance: Opportunitity `Deal_Stages` were classified as either “Engaging,” “Prospecting,” “Won,” or “Lost.” (Because all “Prospecting” entries were undated, they do not figure in any time-oriented analysis.)
 
@@ -42,6 +47,8 @@ Excepting a slight sag in the Spring, cumulative **monthly pipeline** showed hea
 </p>
 
 ---
+
+### Close_Values
 
 **`Close_value` totals** have been – see screenshot below – not unlike a roller coaster. 
 
@@ -61,6 +68,8 @@ Overlaying the month-to-month performance of `Close_Value` totals with the histo
 
 ---
 
+### Product Focus
+
 <details>
 <summary>Click here for full revenue breakdown by regional office</summary>
 
@@ -77,6 +86,8 @@ After it was noted that the Central region’s two offices were, respectively, t
 </p>
 
 ---
+
+### “Engaging” status
 
 It was determined that – for opportunities whose deal_stage **status was “Engaging” – a significant majority of those opportunities were over 140 days old**.
 
@@ -99,6 +110,8 @@ Thus – considering that almost 80% of “Engaging” opportunities are more th
 (A curious, semi-related note: All 500 instances in which an opportunity’s `Deal_Stage` is classified as “Prospecting” are from Central region representatives.)
 
 ---
+
+### Blank `Account` fields
 
 Also investigated was the question of **blank `Account` fields**: The **Sales_Pipeline** table has over 1,400 blanks in the `Account` field (out of 8,800 total rows).
 
