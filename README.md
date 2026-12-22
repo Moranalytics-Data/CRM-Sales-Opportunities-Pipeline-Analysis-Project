@@ -26,6 +26,22 @@ It is described as “B2B sales pipeline data from a fictitious company that sel
 
 ## Findings
 
+Click links for further analysis.
+
+- [Certain Sales Agents are not appearing in the Sales Pipeline history. This suggests a possible data recording issue, a marked falloff in these agents’ performance, or perhaps a need for some sort of reclassification – whatever the case may be to explain these absences.](#sales-agents)
+
+- [Monthly pipeline, after initial, largely steady growth, saw a steep dropoff in the final third of the recording period. Barring some benign existing explanation for this performance, it clearly demands investigation.](#pipeline)
+
+- [Revenues – in terms, at least, of Close_Value totals – behaved in a conspicuously up-and-down fashion during the 14 months measured here. This pattern’s distinctiveness invites speculation that some clearly cyclical factor must be contributing to it. (Comparison of monthly pipeline and revenues over time did not show any clear causal relationship between the two.)](#close_values)
+
+- [A notable disparity within the Central region – one of its offices was the company’s best performer; the other, the worst – was a case study in the importance of which products occupy sales’ focus.](#product-focus)
+
+- [Most opportunities whose `Deal_Stage` is classified as “Engaging” are less than fresh: It should be noted that this classification is largely, one might assume, closer to “Lost” than “Won.”](#engaging-status)
+
+- [There is one conspicuous aberration in the data: Approximately 15% of its entries do not have an `Account` listed. Why this was, I could not determine.](#blank-account-fields)
+
+---
+
 ### Sales Agents
 
 **Top- and bottom-performing offices, sales agents, and products** were determined (see screenshots below for an example of sales agent data). It was noted that  also five sales agents on the **Sales_Team** list do not appear in the **Sales_Pipeline** records.
