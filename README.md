@@ -39,7 +39,7 @@ Regarding overall performance: Excepting a slight sag in the Spring, **monthly p
 
 **`Close_value` totals** have been – see screenshot below – not unlike a roller coaster. 
 
-Although the only Close_Value data available have been for the months of March to December 2017, a pattern can be seen nonetheless: two months ascendant followed by a month in sharp decline, followed then by two more months ascendant, a month in decline, and so forth. (Presumably the sample size here is too limited to justify any prediction that this will be a continuing pattern, but it is nonetheless noticeable.)
+Although the only `Close_Value` data available have been for the months of March to December 2017, a pattern can be seen nonetheless: two months ascendant followed by a month in sharp decline, followed then by two more months ascendant, a month in decline, and so forth. (Presumably the sample size here is too limited to justify any prediction that this will be a continuing pattern, but it is nonetheless noticeable.)
 
 Note also that this pattern is consistent across the regions, Central, East & West.
 
@@ -47,57 +47,60 @@ Note also that this pattern is consistent across the regions, Central, East & We
   <img src="Images/Close_Value Totals by Month_Year _ all tables2.png" width="1000">
 </p>
 
-Overlaying the month-to-month performance of Close_value totals with the historical pipeline does not suggest any obvious connection between the two, even allowing for the delay one would necessarily expect before engaged opportunities necessary blossomed into won opportunities.
+Overlaying the month-to-month performance of `Close_Value` totals with the historical pipeline does not suggest any obvious connection between the two, even allowing for the delay one would necessarily expect before engaged opportunities necessary blossomed into won opportunities.
 
 <p align="center">
-  <img src="Images/Opportunities by Month _ overlay.png" width="1000">
+  <img src="Images/Opportunities by Month _ overlay.png" width="600">
 </p>
 
 <details>
 <summary>Click here for full revenue breakdown by regional office</summary>
 
 <p align="center">
-  <img src="Images/Revenues by Regions.jpg" width="1000">
+  <img src="Images/Revenues by Regions.jpg" width="700">
 </p>
 
 </details>
 
-After it was noted that the Central region’s two offices were, respectively, the top and bottom earners in terms of Close_Value totals, a breakdown of their respective product lineups was generated. As can be seen, the chief differentiator between the two is product focus: Over 60% of the lowest-earning office’s successful opportunities were for the company’s two lowest-priced items.
+After it was noted that the Central region’s two offices were, respectively, the **top and bottom earners** in terms of Close_Value totals (see expanded section, above), a breakdown of their respective product lineups was generated. As can be seen, the chief differentiator between the two is product focus: Over 60% of the lowest-earning office’s successful opportunities were for the company’s two lowest-priced items.
 
 <p align="center">
-  <img src="Images/Central Region comparison.png" width="1000">
+  <img src="Images/Central Region comparison.png" width="700">
 </p>
 
-It was determined that – for opportunities whose deal_stage status was “Engaging” – a significant majority of those opportunities were over 140 days old.
-(For the sake of this project, the inference was made – based on the latest dates that appeared within the dataset – that the sampling occurred on 12/31/17. Which is to say, the opportunities being described above had Engagment_Dates that pre-dated mid-August of 2017.)
+It was determined that – for opportunities whose deal_stage **status was “Engaging” – a significant majority of those opportunities were over 140 days old**.
+
+(For the sake of this project, the inference was made – based on the latest dates that appeared within the dataset – that the sampling occurred on **12/31/17**. Which is to say, the opportunities being described above had `Engagment_Date`s that pre-dated mid-August of 2017.)
 
 <p align="center">
-  <img src="Images/Engaging _ age ranges.png" width="1000">
+  <img src="Images/Engaging _ age ranges.png" width="700">
 </p>
 
-This was significant in that it was also determined that – of those opportunities that had been closed (i.e., had a deal_stage status of either Won or Lost) – each closing came within 140 days of the opportunity’s Engagement_Dates.
+This was significant in that it was also determined that – of those opportunities that had been closed (i.e., had a deal_stage status of either “Won” or “Lost”) – each closing came within 140 days of the opportunity’s `Engagement_Date`s.
 
 <p align="center">
-  <img src="Images/Engagement lengths _ Won_Lost.png" width="1000">
+  <img src="Images/Engagement lengths _ Won_Lost.png" width="800">
 </p>
 
-Thus – considering that almost 80% of “Engaging” opportunities are more than 140 days old – it is not unreasonable to assume that their likelihood of a successful close is very much dwindling. This necessitates viewing these opportunities – and their counts as they appear in the report – in a qualified fashion: positive in the short term but, with time, as a potentially negative indicator.
+*Interesting to note that, following a steep dropoff after two weeks, closings would see a later slight rise before an eventual fadeout.*
+
+Thus – considering that almost 80% of “Engaging” opportunities are more than 140 days old – it is not unreasonable to assume that their likelihood of a successful close is very much dwindling. **This necessitates viewing these opportunities – and their counts as they appear in the report – in a qualified fashion: positive in the short term but, with time, as a potentially negative indicator.**
 
 (A curious, semi-related note: All 500 instances in which an opportunity’s deal_state is classified as “Prospecting” are from Central region representatives.)
 
 ---
 
-The question of blank account fields was investigated: The Sales_Pipeline table has over 1,400 blanks in the “accounts” field (out of 8,800 total rows).
+Also investigated was the question of **blank `account` fields**: The **Sales_Pipeline** table has over 1,400 blanks in the `account` field (out of 8,800 total rows).
 
 Of course, in a real-world scenario, one’s first stop would be to inquire within the company for an explanation as to its standard procedures in such situations.
 In lieu of this avenue, however, an analysis was done to determine if any patterns could be discerned to explain the phenomenon:
--	All such listings are either classified as “Engaging” (1088) or “Prospecting” (337) in the “deal_stage” category.
+-	All such listings are either classified as “Engaging” (1088) or “Prospecting” (337) in the  `deal_stage` category.
 -	The blank account fields do not seem specific to any product(s), sales agent(s), or region(s).
 -	The blank account fields seem consistent through the timeline of the data sampling period.
 
-No definitive patterns could be discerned to explain any logic behind the blank account fields. With no real-world company policies to consult, one is left to assume simply that – within the reality of this fictitious scenario – some opportunities are logged into the system before any specific account is assigned to them.
+No definitive patterns could be discerned to explain any logic behind the blank `account` fields. With no real-world company policies to consult, one is left to assume simply that – within the reality of this fictitious scenario – some opportunities are logged into the system before any specific account is assigned to them.
 
-(Nota bene: Although all blank-account items are either “Engaging” or “Prospecting,” the opposite is not necessarily true — there are numerous instances of the “Engaging” or “Prospecting” status attached to named accounts.)
+(*Nota bene*: Although all blank `account` items are either “Engaging” or “Prospecting,” the opposite is not necessarily true — there are numerous instances of the “Engaging” or “Prospecting” status attached to named accounts.)
 
 
 
