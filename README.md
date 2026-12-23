@@ -66,7 +66,7 @@ Excepting a slight sag in the Spring, cumulative **monthly pipeline** showed hea
 
 ### Close_Values
 
-**`Close_value` totals** have been – see screenshot below – not unlike a roller coaster. 
+**`Close_Value` totals** have been – see screenshot below – not unlike a roller coaster. 
 
 Although the only `Close_Value` data available have been for the months of March to December 2017 (no deals closed before March), a pattern can be seen nonetheless: two months ascendant followed by a month in sharp decline, followed then by two more months ascendant, a month in decline, and so forth. (Presumably the sample size here is too limited to justify any prediction that this will be a continuing pattern, but it is nonetheless noticeable.)
 
@@ -105,7 +105,7 @@ After it was noted that the Central region’s two offices were, respectively, t
 
 ### “Engaging” status
 
-It was determined that – for opportunities whose deal_stage **status was “Engaging” – a significant majority of those opportunities were over 140 days old**.
+It was determined that – for opportunities whose `Deal_Stage` **status was “Engaging” – a significant majority of those opportunities were over 140 days old**.
 
 (For the sake of this project, the inference was made – based on the latest dates that appeared within the dataset – that the sampling occurred on **12/31/17**. Which is to say, the opportunities being described above had `Engagment_Dates` that pre-dated mid-August of 2017.)
 
