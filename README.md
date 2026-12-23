@@ -32,11 +32,11 @@ Click links for further analysis.
 
 - [Monthly pipeline, after initial, largely steady growth, saw a steep dropoff in the final third of the recording period. Barring some benign existing explanation for this performance, it clearly demands investigation.](#pipeline)
 
-- [Revenues – in terms, at least, of Close_Value totals – behaved in a conspicuously up-and-down fashion during the 14 months measured here. This pattern’s distinctiveness invites speculation that some clearly cyclical factor must be contributing to it. (Comparison of monthly pipeline and revenues over time did not show any clear causal relationship between the two.)](#close_values)
+- [Revenues – in terms, at least, of `Close_Value` totals – behaved in a conspicuously up-and-down fashion during the 14 months measured here. This pattern’s distinctiveness invites speculation that some clearly cyclical factor must be contributing to it. (Comparison of monthly pipeline and revenues over time did not show any clear causal relationship between the two.)](#close_values)
 
 - [A notable disparity within the Central region – one of its offices was the company’s best performer; the other, the worst – was a case study in the importance of which products occupy sales’ focus.](#product-focus)
 
-- [Most opportunities whose `Deal_Stage` is classified as “Engaging” are less than fresh: It should be noted that this classification is largely, one might assume, closer to “Lost” than “Won.”](#engaging-status)
+- [Most opportunities whose `Deal_Stage` is classified as “Engaging” are less than fresh: It should be noted that this classification is potentially  closer to “Lost” than “Won.”](#engaging-status)
 
 - [There is one conspicuous aberration in the data: Approximately 15% of its entries do not have an `Account` listed. Why this was, I could not determine.](#blank-account-fields)
 
@@ -139,7 +139,7 @@ In lieu of this avenue, however, an analysis was done to determine if any patter
 
 No definitive patterns could be determined to explain any logic behind the blank `Account` fields. With no real-world company policies to consult, one is left to assume simply that – within the reality of this scenario – some opportunities are indiscriminately logged into the system before any specific account is assigned to them.
 
-(*Nota bene*: Although all blank `Account` items are either “Engaging” or “Prospecting,” the opposite is not necessarily true — there are numerous instances of the “Engaging” or “Prospecting” status attached to named accounts.)
+(*Nota bene*: Although all blank `Account` items are either “Engaging” or “Prospecting,” the opposite is not necessarily true – there are numerous instances of the “Engaging” or “Prospecting” status attached to named accounts.)
 
 
 
