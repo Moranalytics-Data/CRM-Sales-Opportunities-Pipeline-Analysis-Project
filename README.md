@@ -141,5 +141,22 @@ No definitive patterns could be determined to explain any logic behind the blank
 
 (*Nota bene*: Although all blank `Account` items are either “Engaging” or “Prospecting,” the opposite is not necessarily true – there are numerous instances of the “Engaging” or “Prospecting” status attached to named accounts.)
 
+## Limitations / Next Steps
+
+One significant limitation is that this fictitious scenario lacks basic context – the likes of which would be easily enough obtained in a real-world situation – that could potentially offer very simple explanations for some of the issues that this analysis has turned up. In such a real-world scenario, of course, the next steps would be to incorporate said context into these observations. 
+
+Chief examples of these issues are the `Sales_Agents` who appear in the **Sales_Team** table but not In the **Sales_Pipeline** table, and the significant number of `Account` fields in the **Sales_Pipeline** table that are blank.
+
+Likewise, such real-world context could likely explain the rationale behind all opportunities with a `Deal_Stage` status of “Prospecting” being listed without any accompanying date. (It is understandable that assigning such listings an `Engagement_Date` might be seen as potentially muddying the water – i.e., since “Prospecting” is presumably distinct from “Engaging” – but having no date at all precludes inclusion of these “Prospecting” opportunities in any time-based analysis and robs us of the opportunity to measure their freshness.)
+
+Similarly – whereas I have imposed a “freshness standard” of 140 days on those opportunities whose `Deal_Stage` is classified as “Engaging” – in a real-world scenario, the company would presumably have existing criteria for the health of its deals-in-progress.
+
+## What I’ve Learned
+
+At first blush, I had assumed that any `Deal_Stage` that *wasn’t* “Lost” was positive by default. It was only as I began some time-based analyses – specifically, looking at the `Engagement_Date` on those opportunities classified as “Engaging” – that I began to recognize that not only were some of them less than “fresh,” as it were – that it was in fact the case that *most* of them were well past their proverbial born-on date.
+
+Subsequent analysis of the engagement lengths of those opportunities that had been closed – both “Won” and “Lost” – would furthermore indicate that, in fact, the preponderance of “Engaging” opportunities were, as of the time of the data’s sampling, older than the oldest closed opportunity.
+
+This realization – that these moldy opportunities were likely far closer to shuttered storefronts than newly in-play prospects – was a valuable reminder that initial impressions can be more than just misleading: they can, potentially, be the diametrical opposite to the ultimate facts of the matter.
 
 
