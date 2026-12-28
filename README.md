@@ -34,7 +34,7 @@ Click links for further analysis.
 
 - [Revenues – in terms, at least, of `Close_Value` totals – behaved in a conspicuously up-and-down fashion during the 14 months measured here. This pattern’s distinctiveness invites speculation that some clearly cyclical factor must be contributing to it. (Comparison of monthly pipeline and revenues over time did not show any clear causal relationship between the two.)](#close_values)
 
-- [A notable disparity within the Central region – one of its offices was the company’s best performer; the other, the worst – was a case study in the importance of which products occupy sales’ focus.](#product-focus)
+- [A notable disparity within the Central region – one of its offices was the company’s best performer; the other, the worst – was a case study in the importance of which products occupy a sales team’s focus.](#product-focus)
 
 - [Most opportunities whose `Deal_Stage` is classified as “Engaging” are less than fresh: It should be noted that this classification is potentially  closer to “Lost” than “Won.”](#engaging-status)
 
