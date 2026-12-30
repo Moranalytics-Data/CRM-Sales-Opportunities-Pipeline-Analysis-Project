@@ -155,7 +155,7 @@ Similarly – whereas I have imposed a “freshness standard” of 140 days on t
 
 At first blush, I had assumed that any `Deal_Stage` that *wasn’t* “Lost” was positive by default. It was only as I began some time-based analyses – specifically, looking at the `Engagement_Date` on those opportunities classified as “Engaging” – that I began to recognize that not only were some of them less than “fresh,” as it were – that it was in fact the case that *most* of them were well past their proverbial born-on date.
 
-Subsequent analysis of the engagement lengths of those opportunities that had been closed – both “Won” and “Lost” – would furthermore indicate that, in fact, the preponderance of “Engaging” opportunities were, as of the time of the data’s sampling, older than the oldest closed opportunity.
+Subsequent analysis of the engagement lengths of those opportunities that *had* been closed – both “Won” and “Lost” – would furthermore indicate that, in actuality, the preponderance of “Engaging” opportunities were, as of the time of the data’s sampling, older than the oldest closed opportunity.
 
 This realization – that these moldy opportunities were likely far closer to shuttered storefronts than newly in-play prospects – was a valuable reminder that initial impressions can be more than just misleading: they can, potentially, be the diametrical opposite to the ultimate facts of the matter.
 
